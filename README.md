@@ -1,4 +1,4 @@
-# GopherAI RAG
+# GopherAI
 
 一个基于 `Go + Gin + Vue 3` 构建的 AI 应用平台，支持：
 
