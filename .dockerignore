@@ -1,0 +1,9 @@
+.git
+.gitignore
+node_modules
+vue-frontend/node_modules
+startup.stdout.log
+startup.stderr.log
+uploads
+dist
+*.log

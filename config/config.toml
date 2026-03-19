@@ -1,0 +1,46 @@
+[mainConfig]
+appName = "GopherAI"
+host = "0.0.0.0"
+port = 9090
+
+[emailConfig]
+authcode = "your-smtp-authcode"
+email = "your-email@example.com"
+
+[redisConfig]
+host = "127.0.0.1"
+port = 6379
+password = ""
+db = 0
+
+[mysqlConfig]
+host = "127.0.0.1"
+port = 3306
+user = "root"
+password = "change-me"
+databaseName = "GopherAI"
+charset =  "utf8mb4"
+
+[jwtConfig]
+ expire_duration= 8760
+ issuer= "gopherai-rag"
+ subject= "GopherAI"
+ key= "gopherai-rag"
+
+ [rabbitmqConfig]
+  host= "127.0.0.1"
+  port= 5672
+  username= "root"
+  password= "change-me"
+  vhost= "/"
+
+[ragModelConfig]
+embeddingModel = "your-embedding-model-id"
+chatModelName = "your-chat-model-id"
+docDir = "uploads"
+baseUrl = "https://your-openai-compatible-base-url"
+dimension = 1024
+chunkSize = 800
+chunkOverlap = 150
+retrieveTopK = 5
+similarityThreshold = 0.35

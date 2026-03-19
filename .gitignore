@@ -1,0 +1,28 @@
+.env
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Logs and debug output
+*.log
+startup.*.log
+
+# Frontend
+vue-frontend/node_modules/
+vue-frontend/dist/
+
+# IDE files
+.idea/
+
+# Local runtime data
+uploads/
+
+# Temporary debug documents
+tmp_*
+demo-rag.md
